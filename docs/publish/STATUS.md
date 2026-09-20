@@ -3,7 +3,10 @@
 更新时间：2026-09-20
 
 `0.4.1` 发布（2026-09-20）：入口块机制退役，规程仅由用户显式请求经全局 Skill 通道加载，
-`setup.py` 只保留 `status`/`disable` 清理旧入口块。GitHub tag 为 `v0.4.1`，Actions 结果待记录。
+`setup.py` 只保留 `status`/`disable` 清理旧入口块。GitHub tag 为 `v0.4.1`（公开仓提交 `b6727dd`），
+Actions run `35504978082` 全绿，含「Confirm the exact version is public」（本轮轮询窗口内即转公开，
+无 warning）；发布后版本 API 复核 12 个上传文件路径与 SHA-256 全部一致。审计非终态：
+VirusTotal、SkillSpector 回写均 null，初审 `suspicious`/`medium` 暂定。
 
 `0.4.0` 发布（2026-09-14）：精简接力协议。任务状态收敛为 `current.md`，阶段历史写入 `history.md`
 （过长先存原文再压缩），删除 owner、ack、hop、特殊 commit trailer 与强制任务分支，压缩不再依赖
@@ -28,7 +31,7 @@ ClawHub；**不要在推 tag 之后再手工执行 `clawhub skill publish`**，�
 | --- | --- | --- | --- |
 | GitHub | 已发布 | <https://github.com/SnowsonZ/agent-handoff-skill> | `v0.4.1`（2026-09-20）；`v0.4.0` run `34815619413`、`v0.3.0` run `34715721480` 成功 |
 | skills.sh | 已收录 | <https://www.skills.sh/snowsonz/agent-handoff-skill/handoff-installer> | 地址随 2026-09-02 GitHub 仓库改名一并变化 |
-| ClawHub | `0.4.1` 已推 tag，审计待终态 | <https://clawhub.ai/snowsonz/skills/agent-handoff-skill/security-audit> | `0.4.0` 版本 API 12/12 一致；VirusTotal、SkillSpector 回写待复查 |
+| ClawHub | `0.4.1` 已发布，审计待终态 | <https://clawhub.ai/snowsonz/skills/agent-handoff-skill/security-audit> | `0.4.1` 版本 API 12/12 一致；VirusTotal、SkillSpector 回写待复查 |
 | OpenAI Plugins Directory | 延期 | <https://platform.openai.com/plugins> | 用户决定暂不发布；未创建草稿、未上传 bundle、未提交审核 |
 
 ## 当前发布标识
